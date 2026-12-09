@@ -1,0 +1,222 @@
+[
+  {
+    "id": "p01",
+    "slug": "everyday-cotton-tee",
+    "name": "Everyday Cotton Tee",
+    "description": "A soft, mid-weight crew neck tee cut from organic cotton. Holds its shape wash after wash.",
+    "category": "apparel",
+    "price": 2400,
+    "rating": 4.6,
+    "hue": 12,
+    "features": ["100% organic cotton", "Relaxed fit", "Pre-shrunk"]
+  },
+  {
+    "id": "p02",
+    "slug": "merino-crew-sweater",
+    "name": "Merino Crew Sweater",
+    "description": "Fine-gauge merino wool that keeps you warm without the bulk. Ideal for layering.",
+    "category": "apparel",
+    "price": 8900,
+    "rating": 4.8,
+    "hue": 210,
+    "features": ["Extra-fine merino wool", "Ribbed cuffs and hem", "Machine washable on wool cycle"]
+  },
+  {
+    "id": "p03",
+    "slug": "waxed-canvas-jacket",
+    "name": "Waxed Canvas Jacket",
+    "description": "A water-resistant chore jacket with four utility pockets and a corduroy collar.",
+    "category": "apparel",
+    "price": 16500,
+    "rating": 4.5,
+    "hue": 32,
+    "features": ["Waxed cotton canvas", "Four front pockets", "Corduroy collar"]
+  },
+  {
+    "id": "p04",
+    "slug": "linen-button-shirt",
+    "name": "Linen Button Shirt",
+    "description": "Breathable washed linen for warm days. Gets softer every time you wear it.",
+    "category": "apparel",
+    "price": 5800,
+    "rating": 4.3,
+    "hue": 160,
+    "features": ["Washed European linen", "Corozo buttons", "Regular fit"]
+  },
+  {
+    "id": "p05",
+    "slug": "wireless-headphones",
+    "name": "Studio Wireless Headphones",
+    "description": "Over-ear headphones with active noise cancelling and a 40-hour battery.",
+    "category": "electronics",
+    "price": 19900,
+    "rating": 4.7,
+    "hue": 260,
+    "features": ["Active noise cancelling", "40-hour battery life", "USB-C fast charging"]
+  },
+  {
+    "id": "p06",
+    "slug": "mechanical-keyboard",
+    "name": "Compact Mechanical Keyboard",
+    "description": "A 75% layout keyboard with hot-swappable switches and a solid aluminium case.",
+    "category": "electronics",
+    "price": 12900,
+    "rating": 4.6,
+    "hue": 195,
+    "features": ["Hot-swappable switches", "Aluminium case", "Wired and Bluetooth"]
+  },
+  {
+    "id": "p07",
+    "slug": "portable-speaker",
+    "name": "Pocket Bluetooth Speaker",
+    "description": "Surprisingly big sound from a splash-proof speaker that fits in a jacket pocket.",
+    "category": "electronics",
+    "price": 4900,
+    "rating": 4.2,
+    "hue": 340,
+    "features": ["IPX7 splash-proof", "12-hour playback", "Built-in strap"]
+  },
+  {
+    "id": "p08",
+    "slug": "desk-lamp",
+    "name": "Adjustable LED Desk Lamp",
+    "description": "Dimmable, colour-temperature adjustable lamp with a wireless charging base.",
+    "category": "electronics",
+    "price": 7500,
+    "rating": 4.4,
+    "hue": 48,
+    "features": ["5 brightness levels", "Warm to cool light", "Qi charging base"]
+  },
+  {
+    "id": "p09",
+    "slug": "stoneware-mug-set",
+    "name": "Stoneware Mug Set",
+    "description": "Four hand-glazed stoneware mugs. Every piece is slightly different.",
+    "category": "home",
+    "price": 3800,
+    "rating": 4.9,
+    "hue": 22,
+    "features": ["Set of four", "350 ml each", "Dishwasher safe"]
+  },
+  {
+    "id": "p10",
+    "slug": "linen-throw-blanket",
+    "name": "Linen Throw Blanket",
+    "description": "A lightweight stonewashed linen throw for the sofa or the end of the bed.",
+    "category": "home",
+    "price": 9200,
+    "rating": 4.5,
+    "hue": 140,
+    "features": ["Stonewashed linen", "130 × 170 cm", "Fringed edges"]
+  },
+  {
+    "id": "p11",
+    "slug": "ceramic-planter",
+    "name": "Ceramic Planter",
+    "description": "A matte ceramic pot with a drainage hole and matching saucer.",
+    "category": "home",
+    "price": 2900,
+    "rating": 4.1,
+    "hue": 100,
+    "features": ["Drainage hole", "Matching saucer", "Fits 15 cm nursery pots"]
+  },
+  {
+    "id": "p12",
+    "slug": "pour-over-coffee-kit",
+    "name": "Pour-Over Coffee Kit",
+    "description": "Glass carafe, dripper and reusable filter: everything you need for a slow morning.",
+    "category": "home",
+    "price": 5400,
+    "rating": 4.7,
+    "hue": 28,
+    "features": ["Borosilicate glass carafe", "Stainless steel filter", "Makes up to 4 cups"]
+  },
+  {
+    "id": "p13",
+    "slug": "leather-card-wallet",
+    "name": "Leather Card Wallet",
+    "description": "A slim wallet in vegetable-tanned leather with room for six cards and folded notes.",
+    "category": "accessories",
+    "price": 4500,
+    "rating": 4.6,
+    "hue": 18,
+    "features": ["Vegetable-tanned leather", "Holds 6 cards", "Ages beautifully"]
+  },
+  {
+    "id": "p14",
+    "slug": "canvas-tote-bag",
+    "name": "Heavy Canvas Tote",
+    "description": "A sturdy everyday tote with an inner zip pocket and reinforced handles.",
+    "category": "accessories",
+    "price": 3200,
+    "rating": 4.4,
+    "hue": 60,
+    "features": ["16 oz cotton canvas", "Inner zip pocket", "Reinforced handles"]
+  },
+  {
+    "id": "p15",
+    "slug": "minimal-wristwatch",
+    "name": "Minimal Wristwatch",
+    "description": "A clean 38 mm dial on an interchangeable leather strap. Water resistant to 50 m.",
+    "category": "accessories",
+    "price": 14900,
+    "rating": 4.5,
+    "hue": 220,
+    "features": ["Sapphire crystal", "38 mm case", "Quick-release strap"]
+  },
+  {
+    "id": "p16",
+    "slug": "wool-beanie",
+    "name": "Ribbed Wool Beanie",
+    "description": "A classic ribbed beanie knitted from soft lambswool. One size fits most.",
+    "category": "accessories",
+    "price": 2200,
+    "rating": 4.3,
+    "hue": 0,
+    "features": ["Lambswool blend", "Fold-over cuff", "One size"]
+  },
+  {
+    "id": "p17",
+    "slug": "trail-daypack",
+    "name": "Trail Daypack 22L",
+    "description": "A light, weather-resistant daypack with a padded laptop sleeve and hip belt.",
+    "category": "outdoors",
+    "price": 11000,
+    "rating": 4.7,
+    "hue": 120,
+    "features": ["22 litre capacity", "Padded laptop sleeve", "Removable hip belt"]
+  },
+  {
+    "id": "p18",
+    "slug": "insulated-water-bottle",
+    "name": "Insulated Water Bottle",
+    "description": "Double-wall stainless steel bottle that keeps drinks cold for 24 hours.",
+    "category": "outdoors",
+    "price": 3500,
+    "rating": 4.8,
+    "hue": 185,
+    "features": ["750 ml", "Cold 24h / hot 12h", "Leak-proof lid"]
+  },
+  {
+    "id": "p19",
+    "slug": "camping-hammock",
+    "name": "Ultralight Camping Hammock",
+    "description": "Packs down to the size of a grapefruit and sets up in under a minute.",
+    "category": "outdoors",
+    "price": 6800,
+    "rating": 4.4,
+    "hue": 90,
+    "features": ["Ripstop nylon", "Supports up to 180 kg", "Tree straps included"]
+  },
+  {
+    "id": "p20",
+    "slug": "headlamp",
+    "name": "Rechargeable Headlamp",
+    "description": "A 400-lumen headlamp with red night mode and a USB-C rechargeable battery.",
+    "category": "outdoors",
+    "price": 3900,
+    "rating": 4.2,
+    "hue": 300,
+    "features": ["400 lumens", "Red night-vision mode", "USB-C rechargeable"]
+  }
+]
